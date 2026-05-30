@@ -197,4 +197,76 @@
         <div class="hero-content">
             <h1>Master UGC NET English Literature</h1>
             <p>Comprehensive structured batches for Paper 1 & Paper 2 (English). Learn from JRF qualified mentors, crack the new NTA pattern, and secure your Assistant Professorship.</p>
-            <a href="https://
+            <a href="#courses" class="btn">Start Your Journey</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <i class="fas fa-chalkboard-user"></i>
+            <h3>Expert Mentors</h3>
+            <p>Learn from JRF qualified teachers with years of experience</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-book"></i>
+            <h3>Comprehensive Content</h3>
+            <p>Complete coverage of Paper 1 & Paper 2 with updated syllabus</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Track Progress</h3>
+            <p>Regular mock tests and performance analytics</p>
+        </div>
+    </section>
+
+    <section class="courses" id="courses">
+        <h2 class="section-title">Our Batches</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <div class="course-img">Paper 1</div>
+                <div class="course-body">
+                    <h4>Teaching Aptitude & Research</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Teaching Methodology</li>
+                        <li><i class="fas fa-check"></i> Research Methods</li>
+                        <li><i class="fas fa-check"></i> Comprehension Skills</li>
+                    </ul>
+                    <a href="#" class="btn">Enroll Now</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img">Paper 2</div>
+                <div class="course-body">
+                    <h4>English Literature</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Indian Literature</li>
+                        <li><i class="fas fa-check"></i> British & American Literature</li>
+                        <li><i class="fas fa-check"></i> Critical Theories</li>
+                    </ul>
+                    <a href="#" class="btn">Enroll Now</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-img">Combo</div>
+                <div class="course-body">
+                    <h4>Complete UGC NET Package</h4>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Both Papers Covered</li>
+                        <li><i class="fas fa-check"></i> Mock Tests & Analysis</li>
+                        <li><i class="fas fa-check"></i> Doubt Clearance Sessions</li>
+                    </ul>
+                    <a href="#" class="btn">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 NET English Academy. All rights reserved.</p>
+        <p>Crack UGC NET & Secure Your Academic Future</p>
+    </footer>
+
+</body>
+</html>
